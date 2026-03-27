@@ -591,7 +591,7 @@ RECOVERY MEDIA
 MECHANICALS AND MISC
 
 x240 above
-
+-----------------------------------------
 x250 below
 
 Fru P/N Cru Id Description
@@ -1277,6 +1277,7 @@ WIRELESS CARDS
 
 
 x250 above
+-------------------------------
 x260 below
 
 FRU PN CRU ID Description
@@ -1793,6 +1794,7 @@ SSD'S
 WIRELESS CARDS
 
 x260 above
+----------------------------------
 x270 below
 FRU PN CRU ID Description
 00HM611 1 45W,20VDC,3P,WW,DEL
